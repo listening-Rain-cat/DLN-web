@@ -1,0 +1,6 @@
+@import './variables.css';
+@import './base.css';
+
+#app {
+  min-height: 100vh;
+}
